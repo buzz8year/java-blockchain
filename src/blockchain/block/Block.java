@@ -10,7 +10,7 @@ import java.util.List;
 public class Block implements Serializable
 {
     public int id = 1;
-    int difficulty;
+    public int difficulty;
     public int magicNonce;
     public String foundBy;
     public double timeSpent = 0;
