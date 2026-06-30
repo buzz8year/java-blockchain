@@ -1,7 +1,6 @@
 package blockchain;
 
 import blockchain.block.BlockGenerator;
-
 import java.util.concurrent.ExecutionException;
 
 public class Main
@@ -11,6 +10,4 @@ public class Main
         Blockchain blockchain = new Blockchain();
         new BlockGenerator(blockchain).generate(15);
     }
-
 }
-
